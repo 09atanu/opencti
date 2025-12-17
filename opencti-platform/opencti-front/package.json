@@ -23,7 +23,7 @@
     "@rjsf/utils": "5.18.1",
     "analytics": "0.8.11",
     "apexcharts": "3.48.0",
-    "axios": "1.6.8",
+    "axios": "1.12.0",
     "ckeditor5-custom-build": "0.0.1",
     "classnames": "2.5.1",
     "convert": "5.0.0",
@@ -112,7 +112,7 @@
     "chokidar": "3.6.0",
     "compression": "1.7.4",
     "cross-env": "7.0.3",
-    "esbuild": "0.20.2",
+    "esbuild": "0.25.0",
     "esbuild-jest": "0.5.0",
     "eslint": "8.57.0",
     "eslint-config-airbnb": "19.0.4",
@@ -123,9 +123,9 @@
     "eslint-plugin-import": "2.29.1",
     "eslint-plugin-import-newlines": "1.4.0",
     "eslint-plugin-react": "7.34.1",
-    "express": "4.19.2",
+    "express": "4.22.0",
     "fs-extra": "11.2.0",
-    "http-proxy-middleware": "2.0.6",
+    "http-proxy-middleware": "2.0.9",
     "i18n-auto-translation": "1.4.0",
     "jsdom": "24.0.0",
     "monocart-reporter": "2.4.5",
@@ -134,10 +134,10 @@
     "relay-test-utils": "16.2.0",
     "tap": "18.7.1",
     "typescript": "5.4.4",
-    "vite": "5.2.8",
+    "vite": "5.4.21",
     "vite-plugin-relay": "2.1.0",
-    "vite-plugin-static-copy": "1.0.2",
-    "vitest": "1.4.0"
+    "vite-plugin-static-copy": "2.3.2",
+    "vitest": "1.6.1"
   },
   "engines": {
     "node": ">= 17.*"
